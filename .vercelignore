@@ -1,0 +1,8 @@
+.env
+.env.*
+.gev-cache/
+.gev-logs/
+.git/
+node_modules/
+docs/media/
+.vercel/
