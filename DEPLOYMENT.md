@@ -28,6 +28,9 @@ vercel deploy --prod --yes
 The repository is configured for the Vite framework, `npm ci`, `npm run
 build`, and the `dist` output directory.
 
+The Vercel project is connected to `Klurien/gods-eye-view`; pushes to `main`
+trigger a production deployment through the same `vercel.json` settings.
+
 ## Keyless configuration
 
 ```text
